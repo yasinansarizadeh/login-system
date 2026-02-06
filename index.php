@@ -7,6 +7,7 @@ require_once 'includes/config.php'; ?>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>سیستم احراز هویت</title>
     <link rel="stylesheet" href="assets/css/bootstrap.rtl.min.css">
+    <link rel="stylesheet" href="assets/css/animate.css">
     <style>
         .glass-effect {
             background: rgba(255, 255, 255, 0.1);
